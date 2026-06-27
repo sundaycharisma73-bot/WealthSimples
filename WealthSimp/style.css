@@ -1,0 +1,427 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: 1px solid red; */
+}
+
+:root {
+    --font-display: 'Playfair Display',  serif; 
+    --font-body: 'DM Sans', system-ui, sans-serif;
+    --text: #1f1f1f;
+    --muted: #5d5d5d;
+    --surface: #ffffff;
+    --surface-strong: #f8f6f1;
+    --border: rgba(31, 31, 31, 0.08);
+    --accent: #32302f;
+    --radius: 28px;
+    --shadow: 0 28px 68px rgba(42, 46, 53, 0.12);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background: linear-gradient(180deg, #fbfaf8 0%, #f8f6f1 100%);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+a.btn {
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font: inherit;
+    transition: all 0.25s ease;
+}
+
+.container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+header {
+    padding: 12px 0 0;
+    background: transparent;
+}
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 18px;
+}
+
+.logo img {
+    height: 34px;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 14px;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    border-radius: 999px;
+    padding: 10px 18px;
+    font-weight: 500;
+    padding:10px 18px;
+    font-size:12px;
+}
+.btn-primary {
+    background: var(--text);
+    color: #fff;
+}
+
+.btn-secondary{
+    background-color: transparent;
+    color: var(--text);
+    border: 1px solid rgba(31, 31, 31, 0.12);
+}
+
+a {
+    text-decoration: none;
+    columns: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    border-top: 1px solid rgba(31, 31, 31, 0.08);
+    border-bottom: 1px solid rgba(31, 31, 31, 0.08);
+    padding: 12px 0;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.nav-links,
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.nav-link {
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--muted);
+    transition: 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--text);
+}
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* hero section */
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr);
+    gap: 56px;
+    align-items: flex-start;
+    padding: 60px 0 120px;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-copy{
+    max-width:430px;
+}
+
+.small-guy {
+    margin-bottom: 20px;
+    display: inline-block;
+    font-size: 0.88rem;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--accent);
+}
+
+.hero h1{
+    font-family:var(--font-display);
+    font-size:64px;
+    line-height:1.05;
+    letter-spacing:-2px;
+    margin-bottom:24px;
+}
+
+.hero-text{
+    font-size:14px;
+    line-height:1.6;
+    color:#555;
+    max-width:360px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 44px;
+}
+
+.hero-image{
+    display:flex;
+    justify-content:flex-end;
+}
+
+.hero-image img{
+    width:650px;
+    max-width:none;
+    height:auto;
+}
+
+/* .feature-row {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(3, 1fr);
+    padding-top: 2rem;
+    align-items: start;
+    left: 32px;
+} */
+
+.feature-row{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+    margin-top:20px;
+    padding-bottom:50px;
+}
+
+.feature-card{
+    border-top:1px solid #bfbfbf;
+    padding-top:14px;
+}
+
+.feature-card h2{
+    font-size:18px;
+    font-weight:400;
+    font-family:var(--font-display);
+    margin-bottom:8px;
+}
+
+.feature-card p{
+    font-size:12px;
+    line-height:1.6;
+    color:#555;
+}
+
+/* Spend & save section */
+/* TRUST SECTION */
+
+.spend{
+    background:#dcd8cd;
+    padding:90px 0 70px;
+    margin-top:0;
+}
+
+.spend-top{
+    display:grid;
+    grid-template-columns:520px 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.spend-image img{
+    width:100%;
+    display:block;
+}
+
+.spend-content{
+    max-width:380px;
+}
+
+.spend-content h2{
+    font-family:var(--font-display);
+    font-size:58px;
+    line-height:1.05;
+    font-weight:400;
+    color:#2f2a27;
+    margin-bottom:22px;
+}
+
+.spend-content p{
+    font-size:14px;
+    line-height:1.6;
+    color:#47423e;
+}
+.stats-row{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+
+    gap:40px;
+
+    margin-top:80px;
+}
+
+.stat-card{
+    border-top:1px solid #8d8a82;
+    padding-top:16px;
+}
+
+.stat-card h3{
+    font-family:var(--font-display);
+    font-size:32px;
+    font-weight:400;
+    color:#2f2a27;
+    margin-bottom:8px;
+}
+
+.stat-card p{
+    font-size:14px;
+    line-height:1.5;
+    color:#47423e;
+    max-width:230px;
+}
+
+Tax filing
+.tax {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: center;
+    padding: 80px 0;
+    background-color: var(--surface-strong);
+}
+
+.tax h1 {
+    font-size: 4rem;
+    font-family: var(--font-display);
+}
+
+.tax-image img {
+    width: 100%;
+    border-radius: 16px;
+}
+
+.earnings{
+    background:#f7f6f3;
+    padding:80px 0;
+}
+
+.section-label{
+    font-family:var(--font-display);
+    font-size:40px;
+    line-height:1.1;
+    margin-bottom:40px;
+}
+
+.earnings-card{
+    display:grid;
+    grid-template-columns:1fr 420px;
+    gap:60px;
+    align-items:center;
+}
+
+.product-type{
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    margin-bottom:12px;
+}
+
+.earnings-content h2{
+    font-family:var(--font-display);
+    font-size:42px;
+    line-height:1.1;
+    margin-bottom:18px;
+}
+
+.product-description{
+    max-width:420px;
+    font-size:15px;
+    line-height:1.7;
+    color:#555;
+    margin-bottom:24px;
+}
+
+.earnings-image img{
+    width:100%;
+    display:block;
+}
+
+.btn-outline{
+    background:transparent;
+    border:1px solid #222;
+    color:#222;
+}
+
+.investing{
+    background:#fff;
+    padding:100px 0;
+}
+
+.investing-title{
+    font-family:var(--font-display);
+    font-size:60px;
+    line-height:1;
+    margin-bottom:80px;
+}
+
+.investing-item{
+    display:grid;
+    grid-template-columns:1fr 420px;
+    gap:80px;
+    align-items:center;
+    margin-bottom:80px;
+}
+
+.investing-content h3{
+    font-family:var(--font-display);
+    font-size:38px;
+    line-height:1.1;
+    margin:12px 0 16px;
+}
+
+.investing-content p{
+    font-size:15px;
+    line-height:1.7;
+    color:#555;
+}
+
+.investing-image img{
+    width:100%;
+    display:block;
+    border-radius:8px;
+}
+
+
+
